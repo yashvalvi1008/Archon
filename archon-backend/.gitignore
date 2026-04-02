@@ -1,0 +1,62 @@
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage / tooling
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Build artifacts
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# IDE / editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment files / secrets
+.env
+.env.*
+!.env.example
+.encryption.key
+*.key
+*.pem
+
+# Logs and generated reports
+logs/
+*.log
+
+# Generated backup and storage artifacts
+backups/
+storage/
+*.sql
+*.gz
+*.enc
+
+# Local databases and temp files
+*.db
+*.sqlite3
+*.tmp
+*.bak
+
+# Demo / local output files
+demo_output.txt
+demo_distributed_output.txt
+empty_files.txt

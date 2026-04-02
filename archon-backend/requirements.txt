@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+apscheduler
+sqlalchemy
+pymysql
+cryptography
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+pytest
+plyer
