@@ -1,0 +1,19 @@
+# Backend (Python)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# Frontend (Node)
+node_modules/
+dist/
+build/
+.next/
+
+# Common
+*.log
+.DS_Store
+.vscode/
+.idea/
